@@ -1,21 +1,25 @@
-# 💫 About Me:
-🎓 I’m a Computer Science & Engineering (CSE) student at MITE College, with a strong interest in software development and problem-solving<br>💻 I enjoy building Python-based projects and writing clean, readable, and efficient code<br>🌱 Currently strengthening my skills in Python, Data Structures & Algorithms, Git, and GitHub<br>📈 Actively practicing coding problems to improve logical thinking and core CS fundamentals<br>🤝 Open to internships, open-source contributions, and collaborative student projects<br>💬 Ask me about Python, beginner-friendly projects, GitHub workflows, and coding best practices<br>⚡ Fun fact: I focus on learning concepts deeply and applying them through real projects
+# Srujan | AI & Full-Stack Developer
 
+Computer Science Engineering student at **Mangalore Institute of Technology & Engineering (MITE), Moodubidire, Karnataka, India**. I learn by building software projects across AI, Generative AI, developer tools, workflow automation and full-stack web applications.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srujan-206292391?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) 
+- **Portfolio:** https://srujan-portfolio-dun.vercel.app/
+- **Official profile:** https://srujan-portfolio-dun.vercel.app/srujan/
+- **LinkedIn:** https://www.linkedin.com/in/srujan-206292391/
+- **Focus areas:** Python, C++, React, Next.js, AI/GenAI, retrieval-augmented generation, workflow automation and software engineering.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Srujan3208&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Srujan3208&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Srujan3208&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Srujan3208&limit=5&theme=prussian&combine_all_yearly_contributions=true)
+| Project | What it explores | Status / transparency |
+|---|---|---|
+| [AUTONOMIQ](https://github.com/Srujan3208/autonomiq) | Visual workflow automation workspace, agent concepts and integration catalog | Frontend-first prototype; real workflow execution and secure integrations are not connected yet |
+| [TREAN AI](https://trean-ai.vercel.app/) | Video-to-knowledge learning workflows and interactive study conversations | Project prototype / evolving product |
+| [RAILNOVA](https://github.com/Srujan3208/railnova) | Responsive rail-travel application with Next.js and Supabase-oriented architecture | In development; live railway inventory and ticketing require authorized providers |
+| [DevMind AI](https://github.com/Srujan3208/DevMind-AI) | Research into debugging assistance and a reproducible model-training pipeline | Early research and development |
+| [CineFlow AI](https://github.com/Srujan3208/cineflow-ai) | Prompt-to-video interface and Python rendering-worker architecture | Frontend committed; backend integration incomplete |
+| [Modelaitrain](https://github.com/Srujan3208/Modelaitrain) | Local transcript knowledge base with retrieval-grounded chat | Browser-based learning project |
 
----
-[![](https://visitcount.itsvg.in/api?id=Srujan3208&icon=0&color=0)](https://visitcount.itsvg.in)
+I aim to build useful products with clear engineering boundaries, honest project status and maintainable code. For project details, implementation notes and current status, visit the portfolio pages and linked repositories.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Connect
+
+[Portfolio](https://srujan-portfolio-dun.vercel.app/) · [Official profile](https://srujan-portfolio-dun.vercel.app/srujan/) · [LinkedIn](https://www.linkedin.com/in/srujan-206292391/) · [Email](mailto:srujan3208@gmail.com)
