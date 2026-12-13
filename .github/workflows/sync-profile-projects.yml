@@ -1,6 +1,10 @@
 name: Sync GitHub profile projects
 
 on:
+  push:
+    paths:
+      - ".github/workflows/sync-profile-projects.yml"
+      - ".github/scripts/update-projects.mjs"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
