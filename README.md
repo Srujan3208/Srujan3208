@@ -44,7 +44,78 @@ I'm a Computer Science Engineering student at **Mangalore Institute of Technolog
 
 <!-- PROJECTS:START -->
 
-_Public project repositories will appear here automatically._
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/autonomiq">autonomiq</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/autonomiq?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/autonomiq?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/srujan-portfolio">srujan-portfolio</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/srujan-portfolio?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/srujan-portfolio?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/cineflow-ai">cineflow-ai</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/cineflow-ai?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/cineflow-ai?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/DevMind-AI">DevMind-AI</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/DevMind-AI?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/DevMind-AI?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/railnova">railnova</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/railnova?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/railnova?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/Modelaitrain">Modelaitrain</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/Modelaitrain?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/Modelaitrain?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/navioffline">navioffline</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/navioffline?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/navioffline?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/guessing_game">guessing_game</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/guessing_game?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/guessing_game?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/high-score-game">high-score-game</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/high-score-game?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/high-score-game?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/snake_water_gun">snake_water_gun</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/snake_water_gun?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/snake_water_gun?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Srujan3208/melora">melora</a></h3>
+  <p>Explore the source code, implementation and project updates.</p>
+  <p><img src="https://img.shields.io/github/languages/top/Srujan3208/melora?style=flat-square&color=8b5cf6" alt="Top language"> <img src="https://img.shields.io/github/stars/Srujan3208/melora?style=flat-square&color=f5b942" alt="Stars"></p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+<p align="center"><sub>11 public repositories · Automatically synced every 6 hours from GitHub</sub></p>
 
 <!-- PROJECTS:END -->
 
