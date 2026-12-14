@@ -50,15 +50,49 @@ The project gallery below is generated directly from my public GitHub repositori
 <table>
 <tr>
 <td width="50%" valign="top">
-  <h3>✦ <a href="https://github.com/Srujan3208/melora">melora</a></h3>
-  <p>MELORA — Personal AI companion, productivity and intelligent voice calling platform.</p>
+  <h3>✦ <a href="https://github.com/Srujan3208/Treanai">Treanai</a></h3>
+  <p>An AI-powered video knowledge assistant that transforms video transcripts into searchable knowledge and delivers context-aware answers using LLMs and retrieval.</p>
   <p>
-    <img src="https://img.shields.io/github/languages/top/Srujan3208/melora?style=flat-square&color=8b5cf6" alt="Primary language">
-    <img src="https://img.shields.io/github/stars/Srujan3208/melora?style=flat-square&color=f5b942" alt="Stars">
-    <img src="https://img.shields.io/github/forks/Srujan3208/melora?style=flat-square&color=64748b" alt="Forks">
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/Treanai?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/Treanai?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/Treanai?style=flat-square&color=64748b" alt="Forks">
   </p>
-  <p><sub>↗ Updated 2026-12-11</sub></p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
+<td width="50%" valign="top">
+  <h3>✦ <a href="https://github.com/Srujan3208/railnova">railnova</a></h3>
+  <p>A rail-travel companion for exploring journeys, managing trips and accessing travel-day information and passenger services.</p>
+  <p>
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/railnova?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/railnova?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/railnova?style=flat-square&color=64748b" alt="Forks">
+  </p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>✦ <a href="https://github.com/Srujan3208/navioffline">navioffline</a></h3>
+  <p>An offline-oriented navigation project exploring interactive maps, location visualisation and resilient map experiences.</p>
+  <p>
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/navioffline?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/navioffline?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/navioffline?style=flat-square&color=64748b" alt="Forks">
+  </p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
+</td>
+<td width="50%" valign="top">
+  <h3>✦ <a href="https://github.com/Srujan3208/srujan-portfolio">srujan-portfolio</a></h3>
+  <p>My developer portfolio featuring software and AI projects, technical skills, project case studies and professional contact information.</p>
+  <p>
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/srujan-portfolio?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/srujan-portfolio?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/srujan-portfolio?style=flat-square&color=64748b" alt="Forks">
+  </p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/autonomiq">autonomiq</a></h3>
   <p>An AI-native, open-source workflow automation platform and n8n alternative. Build visual workflows, orchestrate autonomous AI agents, integrate APIs, and automate complex tasks using a powerful execution engine.</p>
@@ -67,20 +101,20 @@ The project gallery below is generated directly from my public GitHub repositori
     <img src="https://img.shields.io/github/stars/Srujan3208/autonomiq?style=flat-square&color=f5b942" alt="Stars">
     <img src="https://img.shields.io/github/forks/Srujan3208/autonomiq?style=flat-square&color=64748b" alt="Forks">
   </p>
-  <p><sub>↗ Updated 2026-12-07</sub></p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
+</td>
+<td width="50%" valign="top">
+  <h3>✦ <a href="https://github.com/Srujan3208/melora">melora</a></h3>
+  <p>MELORA — Personal AI companion, productivity and intelligent voice calling platform.</p>
+  <p>
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/melora?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/melora?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/melora?style=flat-square&color=64748b" alt="Forks">
+  </p>
+  <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-  <h3>✦ <a href="https://github.com/Srujan3208/srujan-portfolio">srujan-portfolio</a></h3>
-  <p>A project in continuous development. Explore the source code and implementation.</p>
-  <p>
-    <img src="https://img.shields.io/github/languages/top/Srujan3208/srujan-portfolio?style=flat-square&color=8b5cf6" alt="Primary language">
-    <img src="https://img.shields.io/github/stars/Srujan3208/srujan-portfolio?style=flat-square&color=f5b942" alt="Stars">
-    <img src="https://img.shields.io/github/forks/Srujan3208/srujan-portfolio?style=flat-square&color=64748b" alt="Forks">
-  </p>
-  <p><sub>↗ Updated 2026-11-24</sub></p>
-</td>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/cineflow-ai">cineflow-ai</a></h3>
   <p>A project in continuous development. Explore the source code and implementation.</p>
@@ -91,8 +125,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-11-23</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/DevMind-AI">DevMind-AI</a></h3>
   <p>A domain-specialized AI software debugging assistant trained to analyze programming errors, identify root causes, explain solutions, and generate corrected code.</p>
@@ -102,38 +134,6 @@ The project gallery below is generated directly from my public GitHub repositori
     <img src="https://img.shields.io/github/forks/Srujan3208/DevMind-AI?style=flat-square&color=64748b" alt="Forks">
   </p>
   <p><sub>↗ Updated 2026-11-22</sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3>✦ <a href="https://github.com/Srujan3208/Modelaitrain">Modelaitrain</a></h3>
-  <p>Playback - a chat agent that learns from pasted YouTube video transcripts</p>
-  <p>
-    <img src="https://img.shields.io/github/languages/top/Srujan3208/Modelaitrain?style=flat-square&color=8b5cf6" alt="Primary language">
-    <img src="https://img.shields.io/github/stars/Srujan3208/Modelaitrain?style=flat-square&color=f5b942" alt="Stars">
-    <img src="https://img.shields.io/github/forks/Srujan3208/Modelaitrain?style=flat-square&color=64748b" alt="Forks">
-  </p>
-  <p><sub>↗ Updated 2026-11-21</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3>✦ <a href="https://github.com/Srujan3208/navioffline">navioffline</a></h3>
-  <p>Mobile-first offline navigation web app</p>
-  <p>
-    <img src="https://img.shields.io/github/languages/top/Srujan3208/navioffline?style=flat-square&color=8b5cf6" alt="Primary language">
-    <img src="https://img.shields.io/github/stars/Srujan3208/navioffline?style=flat-square&color=f5b942" alt="Stars">
-    <img src="https://img.shields.io/github/forks/Srujan3208/navioffline?style=flat-square&color=64748b" alt="Forks">
-  </p>
-  <p><sub>↗ Updated 2026-11-21</sub></p>
-</td>
-<td width="50%" valign="top">
-  <h3>✦ <a href="https://github.com/Srujan3208/railnova">railnova</a></h3>
-  <p>RAILNOVA - Smart Railway Booking Platform</p>
-  <p>
-    <img src="https://img.shields.io/github/languages/top/Srujan3208/railnova?style=flat-square&color=8b5cf6" alt="Primary language">
-    <img src="https://img.shields.io/github/stars/Srujan3208/railnova?style=flat-square&color=f5b942" alt="Stars">
-    <img src="https://img.shields.io/github/forks/Srujan3208/railnova?style=flat-square&color=64748b" alt="Forks">
-  </p>
-  <p><sub>↗ Updated 2026-11-15</sub></p>
 </td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@ The project gallery below is generated directly from my public GitHub repositori
 </tr>
 </table>
 
-<p align="center"><sub>↻ Auto-synced from GitHub · 11 public projects · Updated 2026-12-13</sub></p>
+<p align="center"><sub>↻ Auto-synced from GitHub · 11 public projects · Updated 2026-12-14</sub></p>
 
 <!-- PROJECTS:END -->
 
