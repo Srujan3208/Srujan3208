@@ -50,6 +50,16 @@ The project gallery below is generated directly from my public GitHub repositori
 <table>
 <tr>
 <td width="50%" valign="top">
+  <h3>✦ <a href="https://github.com/Srujan3208/aster-desktop">aster-desktop</a></h3>
+  <p>Independent AI-powered Windows desktop assistant inspired by OpenAI Skydive.</p>
+  <p>
+    <img src="https://img.shields.io/github/languages/top/Srujan3208/aster-desktop?style=flat-square&color=8b5cf6" alt="Primary language">
+    <img src="https://img.shields.io/github/stars/Srujan3208/aster-desktop?style=flat-square&color=f5b942" alt="Stars">
+    <img src="https://img.shields.io/github/forks/Srujan3208/aster-desktop?style=flat-square&color=64748b" alt="Forks">
+  </p>
+  <p><sub>↗ Updated 2026-12-16</sub></p>
+</td>
+<td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/Treanai">Treanai</a></h3>
   <p>An AI-powered video knowledge assistant that transforms video transcripts into searchable knowledge and delivers context-aware answers using LLMs and retrieval.</p>
   <p>
@@ -59,6 +69,8 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/railnova">railnova</a></h3>
   <p>A rail-travel companion for exploring journeys, managing trips and accessing travel-day information and passenger services.</p>
@@ -69,8 +81,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/navioffline">navioffline</a></h3>
   <p>An offline-oriented navigation project exploring interactive maps, location visualisation and resilient map experiences.</p>
@@ -81,6 +91,8 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/srujan-portfolio">srujan-portfolio</a></h3>
   <p>My developer portfolio featuring software and AI projects, technical skills, project case studies and professional contact information.</p>
@@ -91,8 +103,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/autonomiq">autonomiq</a></h3>
   <p>An AI-native, open-source workflow automation platform and n8n alternative. Build visual workflows, orchestrate autonomous AI agents, integrate APIs, and automate complex tasks using a powerful execution engine.</p>
@@ -103,6 +113,8 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/melora">melora</a></h3>
   <p>MELORA — Personal AI companion, productivity and intelligent voice calling platform.</p>
@@ -113,8 +125,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-12-13</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/cineflow-ai">cineflow-ai</a></h3>
   <p>A project in continuous development. Explore the source code and implementation.</p>
@@ -125,6 +135,8 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-11-23</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/DevMind-AI">DevMind-AI</a></h3>
   <p>A domain-specialized AI software debugging assistant trained to analyze programming errors, identify root causes, explain solutions, and generate corrected code.</p>
@@ -135,8 +147,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-11-22</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/guessing_game">guessing_game</a></h3>
   <p>A project in continuous development. Explore the source code and implementation.</p>
@@ -147,6 +157,8 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2026-10-13</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/high-score-game">high-score-game</a></h3>
   <p>Python console application that tracks and stores high scores with voice feedback using text-to-speech.</p>
@@ -157,8 +169,6 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2025-12-29</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
   <h3>✦ <a href="https://github.com/Srujan3208/snake_water_gun">snake_water_gun</a></h3>
   <p>Python Snake Water Gun game with voice output</p>
@@ -169,11 +179,10 @@ The project gallery below is generated directly from my public GitHub repositori
   </p>
   <p><sub>↗ Updated 2025-12-25</sub></p>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
-<p align="center"><sub>↻ Auto-synced from GitHub · 11 public projects · Updated 2026-12-16</sub></p>
+<p align="center"><sub>↻ Auto-synced from GitHub · 12 public projects · Updated 2026-12-17</sub></p>
 
 <!-- PROJECTS:END -->
 
